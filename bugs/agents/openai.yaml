@@ -1,0 +1,5 @@
+interface:
+  display_name: "bugs"
+  short_description: "处理禅道 Bug（仅手动触发：$bugs <ID...|列表链接>）"
+policy:
+  allow_implicit_invocation: false
