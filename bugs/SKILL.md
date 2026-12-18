@@ -1,13 +1,15 @@
 ---
 name: bugs
-description: 处理禅道 Bug：按 Bug ID 或禅道列表链接批量修复，走"根因方案确认 → 修复验证 → 提交 → 推送并解决禅道"流程。只能用 /bugs 命令手动触发。
+description: 处理禅道 Bug：按 Bug ID 或禅道列表链接批量修复，走"根因方案确认 → 修复验证 → 提交 → 推送并解决禅道"流程。只能手动触发：Claude Code 用 /bugs，Codex 用 $bugs。
 argument-hint: "<BugID...> | <禅道 Bug 列表链接> | <产品名> | 留空=本项目产品里指派给我的"
 disable-model-invocation: true
 ---
 
 # /bugs：处理禅道指派给我的 Bug
 
-在项目里运行只处理这个项目对应产品的 Bug；不在项目里运行只列清单。
+在项目里运行只处理这个项目对应产品的 Bug，不带参数就是指派给我的全部未解决 Bug；不在项目里运行只列清单。
+
+命令写法：Claude Code 是 `/bugs`，Codex 是 `$bugs`。下文统一写 `/bugs`，提示用户运行命令时换成当前工具的写法。
 
 流程：先和用户确认方案（唯一的方案门禁），之后修复、验证、提交一路做完，最后一张卡片确认推送和禅道操作。
 
